@@ -290,6 +290,3 @@ Uses models pretrained on millions of ImageNet images (ResNet18, ResNet34, ResNe
 
 ---
 
-## License
-
-This project is available under the MIT License.
