@@ -1,0 +1,19 @@
+# Core deep learning stack
+torch>=2.2
+torchvision>=0.17
+
+# Data handling and metrics
+numpy>=1.26
+pillow>=10.2
+scikit-learn>=1.4
+pyyaml>=6.0
+
+# Reporting
+matplotlib>=3.8
+
+# Serving
+flask>=3.0
+gunicorn>=21.2 ; sys_platform != "win32"
+
+# Development
+pytest>=8.0
